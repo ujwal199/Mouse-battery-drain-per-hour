@@ -1,0 +1,42 @@
+#container {
+    text-align: center;
+    margin: 0 auto;
+    max-width: 70%;
+    border: 3px dotted darkolivegreen ;
+}
+button {
+    border: 4px solid lightpink;
+    border-radius: 10px;
+    padding: 10px 15px ;
+    color: white;
+    font-weight: bold;
+    width: 160px;
+}
+#increment-btn {
+    background-color: royalblue;
+}
+#save-btn {
+    background-color: chocolate;
+}
+#test-btn {
+    background-color:cadetblue;
+}
+body {
+    background-image: url("images/mousebattery.jpg"); width: 500px;
+    background-size:cover;
+    height: 100vh;
+
+}
+h1 {
+    font-family: 'Lucida Sans';
+    color: bisque;
+}
+p {
+    color: lightcoral;
+    font-size: larger;
+}
+#count-el {
+    color: bisque;
+}
+
+
